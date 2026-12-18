@@ -1,19 +1,18 @@
 {
   "label": "Sections",
-  "description": "Three pages keep their own list of sections: home, product and category. Only the home page's list is a field here; the product and category lists sit in this same panel, but the dashboard does not offer them, so they are edited at /editor. The product and category pages each keep a required section as well: Product detail on the product page, Category products on the category page. It is what the page exists to show, so it has nothing to set of its own and is not among the Type options here or in the editor's add list. It can be moved but not hidden or deleted, so marketing sections sit above and below it. Every other type can go on any of the three pages, in any number: a hero, a block of text, an image beside text, a call to action, the product grid, an announcement bar, long text, features, steps, stats, testimonials, an FAQ, a logo strip, an image banner, category tiles, a product spotlight or a product row. Every section shows every field here, and only the ones its type uses take effect — each field says which types read it, and a value set on a type that does not read it is discarded the next time the list is read, not merely ignored. Items A to D are the points, steps, figures, quotes, questions or marks of the list sections. The appearance settings — alignment, spacing, width, background, divider, columns, image shape and fit, overlay, button style, text position, logo size, step numbers, category row and product count — change how a section looks without touching its copy. Copy fields can be translated per locale. A hidden section is left off the page entirely; it stays in the editor's list, with its eye, so it can be shown again. Hide every section on the home page and shoppers get nothing between the header and the footer. Leave the home list empty for the standard hero and product grid; empty a product or category list and its required section is left on its own. The editor at /editor adds, reorders, hides and deletes sections, changes their appearance and edits their copy in place; it will not save more than 20 sections on a page.",
+  "description": "Only the home page's sections are here. Product and category pages keep their own lists, edited at /editor, around a required section (Product detail or Category products) that can be moved but not hidden or deleted. Each field says which section types use it; a value set on any other type is discarded. Items A to D are the points, steps, figures, quotes, questions or marks of list sections. Leave the home list empty for the standard hero and product grid. A page holds up to 20 sections.",
   "fields": [
     {
       "id": "home",
       "label": "Home page",
       "type": "collection",
       "item_label": "type",
-      "description": "Sections render top to bottom in this order. This is the home page's list alone; the product and category pages keep their own, which are not fields here — they are edited at /editor.",
       "fields": [
         {
           "id": "id",
           "label": "Section id",
           "type": "short_text",
-          "description": "How the editor tells sections apart. Leave empty to have one assigned; changing it later resets nothing but the editor's bookkeeping."
+          "description": "Leave empty to have one assigned"
         },
         {
           "id": "type",
@@ -98,7 +97,7 @@
           "label": "Hidden",
           "type": "toggle",
           "default": false,
-          "description": "Every type. Keeps the section off the page. It stays in the editor's list, with its eye, so it can be shown again — the page itself leaves it out entirely.",
+          "description": "Every type. A hidden section stays in the editor's list so it can be shown again.",
           "fallback": false
         },
         {
@@ -126,7 +125,7 @@
           "id": "image",
           "label": "Image",
           "type": "image",
-          "description": "Image and text, shown at 4:5; image banner, shown wide; hero, as a background picture behind the copy, under the scrim its Overlay setting asks for. Cropped to fit, and the Image shape and Image fit settings change that. Not the other types — a value set there is discarded the next time the list is read. Uploading a file keeps the picture on this store's own CDN; pasting a third-party URL makes every shopper's browser request that host."
+          "description": "Image and text, shown at 4:5; image banner, shown wide; hero, behind the copy. Cropped to fit unless Image shape and Image fit say otherwise. Upload the file: a third-party URL makes every shopper's browser request that host."
         },
         {
           "id": "layout",
@@ -189,80 +188,80 @@
           "label": "Item A title",
           "type": "text",
           "localized": true,
-          "description": "Item A. Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name."
+          "description": "Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name."
         },
         {
           "id": "text_a",
           "label": "Item A text",
           "type": "long_text",
           "localized": true,
-          "description": "Item A. Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer."
+          "description": "Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer."
         },
         {
           "id": "image_a",
           "label": "Item A image",
           "type": "image",
-          "description": "Item A. Logo strip: the mark, shown in place of the name."
+          "description": "Logo strip: the mark, shown in place of the name."
         },
         {
           "id": "title_b",
           "label": "Item B title",
           "type": "text",
           "localized": true,
-          "description": "Item B. Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name."
+          "description": "Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name."
         },
         {
           "id": "text_b",
           "label": "Item B text",
           "type": "long_text",
           "localized": true,
-          "description": "Item B. Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer."
+          "description": "Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer."
         },
         {
           "id": "image_b",
           "label": "Item B image",
           "type": "image",
-          "description": "Item B. Logo strip: the mark, shown in place of the name."
+          "description": "Logo strip: the mark, shown in place of the name."
         },
         {
           "id": "title_c",
           "label": "Item C title",
           "type": "text",
           "localized": true,
-          "description": "Item C. Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name."
+          "description": "Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name."
         },
         {
           "id": "text_c",
           "label": "Item C text",
           "type": "long_text",
           "localized": true,
-          "description": "Item C. Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer."
+          "description": "Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer."
         },
         {
           "id": "image_c",
           "label": "Item C image",
           "type": "image",
-          "description": "Item C. Logo strip: the mark, shown in place of the name."
+          "description": "Logo strip: the mark, shown in place of the name."
         },
         {
           "id": "title_d",
           "label": "Item D title",
           "type": "text",
           "localized": true,
-          "description": "Item D. Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name. Steps and testimonials have three items and skip this one."
+          "description": "Features, steps and FAQ: the title, step or question; stats: the figure; testimonials: who said it; logo strip: the name. Steps and testimonials have three items and skip this one."
         },
         {
           "id": "text_d",
           "label": "Item D text",
           "type": "long_text",
           "localized": true,
-          "description": "Item D. Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer. Steps and testimonials have three items and skip this one."
+          "description": "Features and steps: the line under the title; stats: the label under the figure; testimonials: the quote; FAQ: the answer. Steps and testimonials have three items and skip this one."
         },
         {
           "id": "image_d",
           "label": "Item D image",
           "type": "image",
-          "description": "Item D. Logo strip: the mark, shown in place of the name."
+          "description": "Logo strip: the mark, shown in place of the name."
         },
         {
           "id": "align",
@@ -274,7 +273,7 @@
             { "value": "center", "label": "Center" },
             { "value": "right", "label": "Right" }
           ],
-          "description": "Every type. Where the copy sits in the band. The announcement bar starts centered; every other type starts left. On the products and product row sections this moves the heading row only — the product names and prices stay left.",
+          "description": "Every type. The announcement bar starts centered, every other type left. On products and product row sections, only the heading row moves.",
           "fallback": false
         },
         {
@@ -288,7 +287,7 @@
             { "value": "normal", "label": "Normal" },
             { "value": "large", "label": "Large" }
           ],
-          "description": "Every type. How much air the section gets above and below, as a multiple of its own rhythm — so the announcement bar stays slim and the hero stays tall.",
+          "description": "Every type. Scales with the section, so the announcement bar stays slim and the hero tall.",
           "fallback": false
         },
         {
@@ -301,7 +300,7 @@
             { "value": "wide", "label": "Wide (full container)" },
             { "value": "full", "label": "Full bleed" }
           ],
-          "description": "Every type. Normal keeps the section's own measure; Wide drops it; Full bleed runs edge to edge. Wide only applies to the hero, text, long text, features, steps, stats, testimonials and FAQ; on any other type the value is discarded the next time the list is read.",
+          "description": "Every type. Normal keeps the section's own measure, Wide drops it, Full bleed runs edge to edge. Wide applies only to the hero, text, long text, features, steps, stats, testimonials and FAQ.",
           "fallback": false
         },
         {
@@ -314,7 +313,7 @@
             { "value": "surface", "label": "Surface tint" },
             { "value": "inverted", "label": "Inverted" }
           ],
-          "description": "Hero, text, image and text, call to action, announcement bar, long text, features, steps, stats, testimonials, FAQ, logo strip, product spotlight. Not the products, product row, categories or image banner sections — a value set there is discarded the next time the list is read.",
+          "description": "Hero, text, image and text, call to action, announcement bar, long text, features, steps, stats, testimonials, FAQ, logo strip, product spotlight.",
           "fallback": false
         },
         {
@@ -326,7 +325,7 @@
             { "value": "line", "label": "Hairline below" },
             { "value": "none", "label": "None" }
           ],
-          "description": "Every type. The hairline under the section. Starts off on the products section, which has never had one, and on for every other type.",
+          "description": "Every type. The hairline under the section. Off by default on the products section.",
           "fallback": false
         },
         {
@@ -340,7 +339,7 @@
             { "value": "3", "label": "Three" },
             { "value": "4", "label": "Four" }
           ],
-          "description": "Products, features, stats, testimonials, categories, product row — on screens wider than 1024px; narrower ones keep two, then one. Testimonials offer one to three and start at three; the rest offer two to four and start at four. On any other type the value is discarded the next time the list is read.",
+          "description": "Products, features, stats, testimonials, categories, product row. On screens wider than 1024px; narrower ones show two, then one. Testimonials take one to three, the rest two to four.",
           "fallback": false
         },
         {
@@ -354,7 +353,7 @@
             { "value": "landscape", "label": "Landscape 16:10" },
             { "value": "wide", "label": "Wide 21:9" }
           ],
-          "description": "Image and text (starts portrait), image banner (starts wide), categories — the tile shape (starts square), product spotlight (starts portrait). On any other type the value is discarded the next time the list is read.",
+          "description": "Image and text (starts portrait), image banner (starts wide), categories — the tile shape (starts square), product spotlight (starts portrait).",
           "fallback": false
         },
         {
@@ -366,7 +365,7 @@
             { "value": "cover", "label": "Fill the box" },
             { "value": "contain", "label": "Fit inside" }
           ],
-          "description": "Image and text (starts at Fill the box) and product spotlight (starts at Fit inside, like a product card). On any other type the value is discarded the next time the list is read.",
+          "description": "Image and text (starts at Fill the box) and product spotlight (starts at Fit inside, like a product card).",
           "fallback": false
         },
         {
@@ -379,7 +378,7 @@
             { "value": "soft", "label": "Soft scrim" },
             { "value": "strong", "label": "Strong scrim" }
           ],
-          "description": "Hero and image banner, both starting at Soft scrim — the wash that keeps copy readable over a picture. On any other type the value is discarded the next time the list is read.",
+          "description": "Hero and image banner. Starts at Soft scrim, which keeps copy readable over a picture.",
           "fallback": false
         },
         {
@@ -391,7 +390,7 @@
             { "value": "primary", "label": "Filled" },
             { "value": "outline", "label": "Outline" }
           ],
-          "description": "Call to action, image banner, product spotlight. Buttons elsewhere on the store are untouched. On any other type the value is discarded the next time the list is read.",
+          "description": "Call to action, image banner, product spotlight.",
           "fallback": false
         },
         {
@@ -404,7 +403,7 @@
             { "value": "middle", "label": "Middle" },
             { "value": "bottom", "label": "Bottom" }
           ],
-          "description": "Image banner only. Where the copy sits over the picture. On any other type the value is discarded the next time the list is read.",
+          "description": "Image banner only.",
           "fallback": false
         },
         {
@@ -417,7 +416,7 @@
             { "value": "medium", "label": "Medium" },
             { "value": "large", "label": "Large" }
           ],
-          "description": "Logo strip only. How tall each mark is drawn. On any other type the value is discarded the next time the list is read.",
+          "description": "Logo strip only.",
           "fallback": false
         },
         {
@@ -429,7 +428,7 @@
             { "value": "show", "label": "Show" },
             { "value": "hide", "label": "Hide" }
           ],
-          "description": "Products only. The row of category links above the grid. On any other type the value is discarded the next time the list is read.",
+          "description": "Products only. The row of category links above the grid.",
           "fallback": false
         },
         {
@@ -441,7 +440,7 @@
             { "value": "show", "label": "Show" },
             { "value": "hide", "label": "Hide" }
           ],
-          "description": "Products only. The \"12 products\" line beside the heading. On any other type the value is discarded the next time the list is read.",
+          "description": "Products only. The \"12 products\" line beside the heading.",
           "fallback": false
         },
         {
@@ -453,7 +452,7 @@
             { "value": "numbers", "label": "Numbered" },
             { "value": "none", "label": "None" }
           ],
-          "description": "Steps only. The 01 / 02 / 03 above each step. On any other type the value is discarded the next time the list is read.",
+          "description": "Steps only. The 01 / 02 / 03 above each step.",
           "fallback": false
         }
       ]

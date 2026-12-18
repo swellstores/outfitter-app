@@ -1,6 +1,6 @@
 {
   "label": "Content",
-  "description": "The store's own words: every heading, label, button and message the shop shows, grouped by page. Each field can be translated per locale. Product, category, cart and order details come from the catalog and are not here.",
+  "description": "Each field can be translated per locale. Product, category, cart and order details come from the catalog, not here.",
   "fields": [
     {
       "type": "field_group",
